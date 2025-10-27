@@ -1,0 +1,87 @@
+.sidebar {
+  width: 240px;
+  position: fixed;
+  background-color: #111;
+  color: white;
+  height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.logo {
+  margin-bottom: 20px;
+  font-size: 1.3rem;
+}
+
+.logo a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  width: 100%;
+  text-align: left;
+  padding: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.menu-btn:hover {
+  background-color: #2a2a42;
+}
+
+.submenu {
+  list-style: none;
+  margin: 5px 0 10px 20px;
+  padding: 0;
+  animation: fadeIn 0.3s ease;
+}
+
+.submenu li {
+  padding: 6px 0;
+  cursor: pointer;
+  color: #fff;
+  transition: color 0.3s;
+}
+
+.submenu a {
+    text-decoration: none;
+    color: #ccccff;
+}
+
+.submenu a:hover {
+    color: #fff;
+}
+
+li {
+    list-style: none;
+}
+
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-3px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media screen and (max-width: 769px) {
+    .sidebar {
+      display: none;
+    }
+}
